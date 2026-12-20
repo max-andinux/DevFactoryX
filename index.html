@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELTRIX | Electrodomésticos y línea blanca en Bolivia</title>
+<meta name="description" content="Compra refrigeradores, cocinas, lavadoras, televisores y más con envío a toda Bolivia. Paga con QR, transferencia, Tigo Money o tarjeta VISA.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12244F;--blue:#1D3F8F;--sky:#E8EEF9;--bg:#F6F8FC;--card:#fff;--sun:#F6B800;--red:#C62839;--green:#1E7A4C;--tx:#1B2230;--mut:#5B6578;--ln:#D9E0EE;--r:10px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0F172A;--card:#17213B;--sky:#1D2B52;--tx:#EAF0FF;--mut:#A3B0CC;--ln:#2C3A63;--ink:#0B1530}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 'Public Sans',system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+h1,h2,h3{font-family:'Bricolage Grotesque','Public Sans',sans-serif;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+.top{background:var(--ink);color:#fff;font-size:14px;padding:6px 0;text-align:center}
+header{background:var(--blue);color:#fff;position:sticky;top:0;z-index:20}
+.hd{display:flex;align-items:center;gap:16px;padding:12px 20px;max-width:1180px;margin:auto}
+.logo{font:800 26px 'Bricolage Grotesque',sans-serif;letter-spacing:.5px;text-decoration:none}.logo b{color:var(--sun)}
+.search{flex:1;display:flex}.search input{flex:1;min-width:0;padding:11px 14px;border:0;border-radius:var(--r) 0 0 var(--r);font:inherit}
+.search button{background:var(--sun);border:0;padding:0 18px;border-radius:0 var(--r) var(--r) 0;font-weight:600;color:#1B2230}
+.ib{background:transparent;border:1px solid #ffffff55;color:#fff;border-radius:var(--r);padding:9px 12px;position:relative}
+.cnt{position:absolute;top:-8px;right:-8px;background:var(--sun);color:#1B2230;border-radius:99px;font-size:12px;font-weight:700;min-width:20px;height:20px;display:grid;place-items:center}
+.hero{background:linear-gradient(120deg,var(--blue),var(--ink));color:#fff;padding:56px 0}
+.hg{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800}.hero p{font-size:18px;max-width:46ch;color:#DCE6FF}
+.btn{display:inline-block;background:var(--sun);color:#1B2230;border:0;border-radius:var(--r);padding:12px 22px;font-weight:600;text-decoration:none}
+.btn.o{background:transparent;color:inherit;border:1px solid currentColor}
+.deal{background:#ffffff14;border:1px solid #ffffff33;border-radius:16px;padding:22px;display:flex;gap:18px;align-items:center}
+.deal .big{font-size:84px;line-height:1}.deal s{color:#B9C8EE}.deal strong{font:800 32px 'Bricolage Grotesque'}
+.perks{background:var(--card);border-bottom:1px solid var(--ln)}.perks ul{list-style:none;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px 28px;max-width:1180px;font-size:14px;color:var(--mut)}
+section.s{padding:44px 0}.s h2{font-size:30px;margin-bottom:18px}
+.cats{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--card);border:1px solid var(--ln);border-radius:99px;padding:9px 16px;color:var(--tx)}
+.chip[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:18px}
+select,input,textarea{font:inherit;padding:10px 12px;border:1px solid var(--ln);border-radius:var(--r);background:var(--card);color:var(--tx)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.p{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.pi{background:var(--sky);height:150px;display:grid;place-items:center;font-size:72px;position:relative;border:0;width:100%}
+.tag{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font:600 13px 'Public Sans';padding:2px 9px;border-radius:6px}
+.fav{position:absolute;top:8px;right:8px;background:var(--card);border:1px solid var(--ln);border-radius:99px;width:34px;height:34px;font-size:17px;color:var(--red)}
+.pb{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}.pb h3{font-size:17px}
+.m{font-size:13px;color:var(--mut)}.pr{font:800 22px 'Bricolage Grotesque'}.pr s{font:400 14px 'Public Sans';color:var(--mut);margin-left:6px}
+.pb .btn{margin-top:auto;text-align:center;width:100%}
+.ok{color:var(--green)}.no{color:var(--red)}
+.bn{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.bn div{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:20px}
+.pay{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.pay span{border:1px solid var(--ln);background:var(--card);border-radius:8px;padding:6px 12px;font-size:14px}
+footer{background:var(--ink);color:#C9D5F2;padding:36px 0;margin-top:20px}.fg{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}footer h3{color:#fff;font-size:18px;margin-bottom:8px}footer a{display:block;color:#C9D5F2;text-decoration:none;padding:2px 0}
+dialog{border:0;border-radius:16px;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--card);color:var(--tx)}dialog::backdrop{background:#0008}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--ln)}.db{padding:20px}
+.x{background:none;border:0;font-size:26px;color:var(--tx)}
+.pd{display:grid;grid-template-columns:1fr 1.2fr;gap:22px}.pd .pi{height:240px;border-radius:12px;font-size:110px}
+.pd ul{padding-left:18px;margin:8px 0}
+.dr{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--card);z-index:40;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .25s;box-shadow:-8px 0 30px #0004}
+.dr.on{transform:none}.ov{position:fixed;inset:0;background:#0006;z-index:30;display:none}.ov.on{display:block}
+.ci{display:grid;grid-template-columns:48px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}
+.q{display:inline-flex;align-items:center;border:1px solid var(--ln);border-radius:8px}.q button{background:none;border:0;padding:2px 10px;font-size:18px;color:var(--tx)}
+.tot{padding:16px 20px;border-top:1px solid var(--ln);background:var(--sky)}.tot div{display:flex;justify-content:space-between;margin:3px 0}
+.f{display:grid;gap:10px}.f label{display:grid;gap:4px;font-size:14px;font-weight:500}.f .r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{font-size:13px;color:var(--mut)}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:99px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}#toast.on{opacity:1}
+@media(max-width:800px){.hg,.pd,.fg,.bn{grid-template-columns:1fr}.hd{flex-wrap:wrap}.search{order:3;flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="top">Envíos a toda Bolivia · Garantía en todos los productos · Paga con QR, transferencia, Tigo Money o VISA</div>
+<header><div class="hd">
+<a class="logo" href="#">VELTR<b>I</b>X</a>
+<form class="search" role="search" onsubmit="event.preventDefault();state.q=q.value;render();location.hash='catalogo'">
+<input id="q" type="search" placeholder="Busca refrigeradores, lavadoras, TV…" aria-label="Buscar productos" list="sug"><datalist id="sug"></datalist><button>Buscar</button></form>
+<button class="ib" onclick="openFavs()" aria-label="Favoritos">♥ <span class="cnt" id="fc">0</span></button>
+<button class="ib" onclick="openAcc()">Mi cuenta</button>
+<button class="ib" onclick="toggleCart(true)" aria-label="Abrir carrito">🛒 <span class="cnt" id="cc">0</span></button>
+</div></header>
+
+<section class="hero"><div class="wrap hg">
+<div><h1>Equipa tu hogar sin salir de casa</h1>
+<p>Refrigeradores, cocinas, lavadoras y más, con envío a toda Bolivia y pago seguro.</p>
+<p><a class="btn" href="#catalogo">Ver catálogo</a> <a class="btn o" href="#ofertas">Ver ofertas</a></p></div>
+<div class="deal" id="heroDeal"></div></div></section>
+<div class="perks"><ul><li>🚚 Envío a todo el país</li><li>🔒 Pago cifrado (TLS)</li><li>🛡️ Garantía incluida</li><li>⭐ Puntos VELTRIX en cada compra</li><li>🧾 Factura electrónica</li></ul></div>
+
+<main>
+<section class="s" id="ofertas"><div class="wrap"><h2>Ofertas destacadas</h2><div class="grid" id="offers"></div></div></section>
+<section class="s" id="catalogo" style="background:var(--card)"><div class="wrap">
+<h2>Catálogo</h2>
+<div class="cats" id="cats" role="group" aria-label="Categorías"></div>
+<div class="bar" style="margin-top:18px">
+<span class="m" id="rc"></span>
+<div><label class="m">Precio máx. <select id="pm" onchange="state.pm=+this.value;render()"><option value="0">Sin límite</option><option value="1500">Bs 1.500</option><option value="3000">Bs 3.000</option><option value="6000">Bs 6.000</option></select></label>
+<label class="m">Ordenar <select id="so" onchange="state.so=this.value;render()"><option value="">Relevancia</option><option value="a">Menor precio</option><option value="d">Mayor precio</option><option value="v">Más vendidos</option></select></label></div></div>
+<div class="grid" id="list"></div></div></section>
+<section class="s"><div class="wrap"><h2>Compra fácil</h2><div class="bn">
+<div><h3>Con o sin cuenta</h3><p class="m">Compra como invitado o regístrate para ver tus pedidos, facturas y puntos.</p></div>
+<div><h3>Cupones y puntos</h3><p class="m">Prueba el cupón <b>VELTRIX10</b> en el carrito para 10% de descuento.</p></div>
+<div><h3>Medios de pago</h3><div class="pay"><span>QR interoperable</span><span>Transferencia</span><span>Tigo Money</span><span>VISA</span></div></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap fg">
+<div><h3>VELTRIX</h3><p>Electrodomésticos, línea blanca y artículos para el hogar en Bolivia.</p></div>
+<div><h3>Ayuda</h3><a href="#">Envíos y entregas</a><a href="#">Garantías</a><a href="#">Preguntas frecuentes</a></div>
+<div><h3>Empresa</h3><a href="#">Nosotros</a><a href="#">Blog y noticias</a><a href="#">Términos y privacidad</a></div>
+</div></footer>
+
+<div class="ov" id="ov" onclick="toggleCart(false)"></div>
+<aside class="dr" id="dr" aria-label="Carrito" aria-hidden="true">
+<div class="dh"><h2 style="font-size:22px">Tu carrito</h2><button class="x" onclick="toggleCart(false)" aria-label="Cerrar carrito">×</button></div>
+<div class="db" style="flex:1;overflow:auto" id="ci"></div>
+<div class="tot" id="tot"></div></aside>
+
+<dialog id="dlg"><div class="dh"><h2 id="dt" style="font-size:22px"></h2><button class="x" onclick="dlg.close()" aria-label="Cerrar">×</button></div><div class="db" id="dbd"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+const P=[
+{id:1,n:'Refrigerador No Frost 350 L',c:'Refrigeradores',e:'🧊',p:3890,o:4590,s:14,v:95,g:'24 meses',d:['Tecnología No Frost','Clase de eficiencia A+','Dispensador de agua','Acabado inoxidable']},
+{id:2,n:'Refrigerador 2 puertas 260 L',c:'Refrigeradores',e:'🧊',p:2790,o:0,s:9,v:70,g:'18 meses',d:['Congelador superior','Estantes de vidrio','Bajo consumo']},
+{id:3,n:'Cocina a gas 5 hornallas',c:'Cocinas',e:'🍳',p:2350,o:2790,s:6,v:88,g:'12 meses',d:['Horno con grill','Encendido eléctrico','Parrillas de hierro fundido']},
+{id:4,n:'Cocina empotrable 4 hornallas',c:'Cocinas',e:'🍳',p:1790,o:0,s:0,v:40,g:'12 meses',d:['Vidrio templado','Válvulas de seguridad']},
+{id:5,n:'Lavadora automática 12 kg',c:'Lavadoras',e:'🧺',p:3190,o:3690,s:11,v:92,g:'24 meses',d:['Carga superior','12 programas','Motor inverter']},
+{id:6,n:'Lavadora semiautomática 8 kg',c:'Lavadoras',e:'🧺',p:1190,o:0,s:20,v:60,g:'12 meses',d:['Doble tina','Centrifugado potente']},
+{id:7,n:'Horno microondas 25 L',c:'Pequeños',e:'📡',p:690,o:790,s:25,v:80,g:'12 meses',d:['Panel digital','Función descongelar','Grill']},
+{id:8,n:'Licuadora 1,5 L 700 W',c:'Pequeños',e:'🥤',p:290,o:0,s:40,v:75,g:'12 meses',d:['Jarra de vidrio','5 velocidades']},
+{id:9,n:'Cafetera automática 12 tazas',c:'Pequeños',e:'☕',p:350,o:420,s:18,v:55,g:'12 meses',d:['Filtro permanente','Programable']},
+{id:10,n:'Ventilador de pie 18"',c:'Pequeños',e:'🌀',p:260,o:0,s:30,v:50,g:'6 meses',d:['3 velocidades','Altura regulable']},
+{id:11,n:'Televisor Smart 50" 4K',c:'Televisores',e:'📺',p:3290,o:3990,s:8,v:90,g:'24 meses',d:['Resolución 4K UHD','Apps de streaming','Wi-Fi integrado']},
+{id:12,n:'Televisor Smart 32" HD',c:'Televisores',e:'📺',p:1390,o:0,s:15,v:65,g:'12 meses',d:['Resolución HD','Android TV','2 puertos HDMI']}];
+const CATS=['Todos','Refrigeradores','Cocinas','Lavadoras','Televisores','Pequeños'];
+const SHIP={'La Paz / El Alto':30,'Santa Cruz':50,'Cochabamba':50,'Otra ciudad':90};
+const state={cat:'Todos',q:'',pm:0,so:''};
+let cart={},favs={},coupon=0;
+try{cart=JSON.parse(localStorage.getItem('vx_cart')||'{}')}catch(e){}
+const $=id=>document.getElementById(id),Bs=n=>'Bs '+n.toLocaleString('es-BO');
+const save=()=>{try{localStorage.setItem('vx_cart',JSON.stringify(cart))}catch(e){}};
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1800)};
+const card=p=>`<article class="p"><button class="pi" onclick="detail(${p.id})" aria-label="Ver ${p.n}">${p.e}${p.o?`<span class="tag">-${Math.round(100-p.p*100/p.o)}%</span>`:''}</button>
+<button class="fav" onclick="fav(${p.id})" aria-label="Favorito" aria-pressed="${!!favs[p.id]}">${favs[p.id]?'♥':'♡'}</button>
+<div class="pb"><span class="m">${p.c}</span><h3>${p.n}</h3><div class="pr">${Bs(p.p)}${p.o?`<s>${Bs(p.o)}</s>`:''}</div>
+<span class="m ${p.s?'ok':'no'}">${p.s?'Disponible ('+p.s+')':'Agotado'}</span>
+<button class="btn" ${p.s?'':'disabled'} onclick="add(${p.id})">${p.s?'Agregar al carrito':'Sin stock'}</button></div></article>`;
+function render(){
+ $('cats').innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${state.cat==c}" onclick="state.cat='${c}';render()">${c}</button>`).join('');
+ let l=P.filter(p=>(state.cat=='Todos'||p.c==state.cat)&&(!state.pm||p.p<=state.pm)&&p.n.toLowerCase().includes(state.q.toLowerCase()));
+ if(state.so=='a')l.sort((a,b)=>a.p-b.p);if(state.so=='d')l.sort((a,b)=>b.p-a.p);if(state.so=='v')l.sort((a,b)=>b.v-a.v);
+ $('list').innerHTML=l.length?l.map(card).join(''):'<p>No encontramos productos con esos filtros. Prueba otra categoría o quita el filtro de precio.</p>';
+ $('rc').textContent=l.length+' productos';
+ $('offers').innerHTML=P.filter(p=>p.o).sort((a,b)=>(b.o-b.p)-(a.o-a.p)).slice(0,4).map(card).join('');
+ const h=P.find(p=>p.id==5);$('heroDeal').innerHTML=`<div class="big">${h.e}</div><div><div class="m" style="color:#B9C8EE">Oferta de la semana</div><h2 style="font-size:22px">${h.n}</h2><s>${Bs(h.o)}</s> <strong>${Bs(h.p)}</strong><br><button class="btn" style="margin-top:10px" onclick="add(5)">Agregar al carrito</button></div>`;
+ $('sug').innerHTML=P.map(p=>`<option value="${p.n}">`).join('');
+ $('fc').textContent=Object.keys(favs).length;
+}
+function add(id){cart[id]=(cart[id]||0)+1;if(cart[id]>P.find(p=>p.id==id).s)cart[id]--,toast('No hay más unidades disponibles');else toast('Agregado al carrito');save();drawCart()}
+function fav(id){favs[id]?delete favs[id]:favs[id]=1;render()}
+function openFavs(){const l=P.filter(p=>favs[p.id]);$('dt').textContent='Tus favoritos';$('dbd').innerHTML=l.length?`<div class="grid">${l.map(card).join('')}</div>`:'<p>Aún no tienes favoritos. Toca ♡ en un producto para guardarlo.</p>';dlg.showModal()}
+function detail(id){const p=P.find(x=>x.id==id);$('dt').textContent=p.n;
+ $('dbd').innerHTML=`<div class="pd"><div class="pi">${p.e}</div><div><div class="pr">${Bs(p.p)}${p.o?`<s>${Bs(p.o)}</s>`:''}</div>
+ <p class="${p.s?'ok':'no'}">${p.s?'Disponible: '+p.s+' unidades':'Agotado'}</p><h3 style="font-size:17px">Características</h3><ul>${p.d.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <p><b>Garantía:</b> ${p.g}</p><button class="btn" ${p.s?'':'disabled'} onclick="add(${p.id});dlg.close();toggleCart(true)">Agregar al carrito</button>
+ <p class="note">Fotos, videos y opiniones de clientes se cargan desde el panel administrativo.</p></div></div>`;dlg.showModal()}
+function toggleCart(o){$('dr').classList.toggle('on',o);$('ov').classList.toggle('on',o);$('dr').setAttribute('aria-hidden',!o);if(o)drawCart()}
+function chg(id,d){cart[id]=(cart[id]||0)+d;const s=P.find(p=>p.id==id).s;if(cart[id]>s)cart[id]=s;if(cart[id]<=0)delete cart[id];save();drawCart()}
+const sub=()=>Object.entries(cart).reduce((a,[i,q])=>a+P.find(p=>p.id==i).p*q,0);
+function drawCart(){const e=Object.entries(cart);$('cc').textContent=e.reduce((a,[,q])=>a+q,0);
+ $('ci').innerHTML=e.length?e.map(([i,q])=>{const p=P.find(x=>x.id==i);return `<div class="ci"><span style="font-size:34px">${p.e}</span><div><b>${p.n}</b><div class="m">${Bs(p.p)}</div><span class="q"><button onclick="chg(${i},-1)" aria-label="Quitar uno">−</button>${q}<button onclick="chg(${i},1)" aria-label="Agregar uno">+</button></span></div><b>${Bs(p.p*q)}</b></div>`}).join(''):'<p>Tu carrito está vacío. Explora el catálogo y agrega tu primer producto.</p>';
+ const s=sub(),d=Math.round(s*coupon);
+ $('tot').innerHTML=e.length?`<div><span>Subtotal</span><span>${Bs(s)}</span></div>${d?`<div><span>Descuento</span><span>-${Bs(d)}</span></div>`:''}<div><b>Total (sin envío)</b><b>${Bs(s-d)}</b></div>
+ <div style="gap:6px;margin-top:8px"><input id="cp" placeholder="Cupón" style="flex:1;min-width:0"><button class="btn o" style="color:var(--tx)" onclick="applyCp()">Aplicar</button></div>
+ <button class="btn" style="width:100%;margin-top:10px" onclick="checkout()">Ir a pagar</button>`:'';}
+function applyCp(){if($('cp').value.trim().toUpperCase()=='VELTRIX10'){coupon=.1;toast('Cupón aplicado: 10%')}else{coupon=0;toast('Cupón no válido')}drawCart()}
+function checkout(){toggleCart(false);$('dt').textContent='Finalizar compra';
+ $('dbd').innerHTML=`<form class="f" onsubmit="pay(event)"><p class="note">Compras como invitado. Si tienes cuenta, inicia sesión desde “Mi cuenta”.</p>
+ <div class="r2"><label>Nombre completo<input name="n" required autocomplete="name"></label><label>Celular<input name="t" required inputmode="tel" pattern="[0-9+ ]{7,15}" autocomplete="tel"></label></div>
+ <label>Correo electrónico<input name="m" type="email" required autocomplete="email"></label>
+ <div class="r2"><label>Ciudad<select name="c" id="cs" onchange="shipUpd()">${Object.keys(SHIP).map(k=>`<option>${k}</option>`).join('')}</select></label><label>Dirección de entrega<input name="a" required autocomplete="street-address"></label></div>
+ <label>Medio de pago<select name="p"><option>QR interoperable</option><option>Transferencia bancaria</option><option>Tigo Money</option><option>Tarjeta VISA</option></select></label>
+ <div class="tot" style="border-radius:10px" id="ft"></div><button class="btn">Confirmar pedido</button></form>`;shipUpd();dlg.showModal()}
+function shipUpd(){const s=sub(),d=Math.round(s*coupon),e=SHIP[$('cs').value];$('ft').innerHTML=`<div><span>Productos</span><span>${Bs(s-d)}</span></div><div><span>Envío (referencial)</span><span>${Bs(e)}</span></div><div><b>Total a pagar</b><b>${Bs(s-d+e)}</b></div>`}
+function pay(ev){ev.preventDefault();const n='VX-'+Date.now().toString().slice(-7);cart={};coupon=0;save();drawCart();
+ $('dt').textContent='Pedido confirmado';$('dbd').innerHTML=`<p>Tu número de pedido es <b>${n}</b>.</p><p>Te enviaremos la confirmación por correo y WhatsApp con el detalle de pago y el seguimiento de tu entrega.</p><p class="note">Versión de demostración: aquí se conectará la pasarela de pagos y el panel de pedidos.</p><button class="btn" onclick="dlg.close()">Seguir comprando</button>`}
+function openAcc(){$('dt').textContent='Mi cuenta';$('dbd').innerHTML=`<form class="f" onsubmit="event.preventDefault();toast('Demostración: el acceso se conecta al servidor')"><label>Correo<input type="email" required autocomplete="username"></label><label>Contraseña<input type="password" required autocomplete="current-password" minlength="10"></label><button class="btn">Ingresar</button><p class="note">Desde tu cuenta verás perfil, direcciones, historial, facturas, seguimiento y puntos.</p></form>`;dlg.showModal()}
+const dlg=$('dlg');render();drawCart();
+</script>
+</body>
+</html>
